@@ -1,0 +1,12 @@
+/* li:nth-child(4){
+    color: red;
+}
+ul space li for grandchild */
+ /* ul > li
+div + li{
+    color: aqua;
+}
+this is sibling selector  */
+input[type="text"]{
+    background-color: red;
+}

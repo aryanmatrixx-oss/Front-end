@@ -1,0 +1,91 @@
+<!-- The CSS property transform: translate(x,y) is used to move (shift) an element from its original position on the X (horizontal) and Y (vertical) axes. -->
+
+ <!-- vw = view port eg 100vw -->
+
+  <!-- transform: translate(x,y); it is uses of align in the same view point if somthing get out of the screen or view point -->
+
+  <!-- static →   Default. Elements stay in normal flow, no special positioning.
+       relative → Stays in flow, but can be shifted with top/left/right/bottom.
+       absolute → Removed from flow, positioned relative to nearest positioned    ancestor.
+       fixed →    Removed from flow, positioned relative to viewport, doesn’t move on scroll.
+       sticky →   Acts like relative, but sticks to a given edge when scrolling. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sept_11</title>
+    <style>
+        /* .container1 {
+            border: 4px solid purple;
+            border-radius: 200px;
+            /* display: inline; */
+            /* width: 300px;
+            margin: auto;
+            padding: auto; */
+        /* *{
+            margin: 0px;
+            padding: 0px; */
+        
+        body {
+              width:200vw ; 
+              height: 200vw; 
+            }
+        .container{
+            height: 100vw;
+            width: 100vw;
+        }    
+    
+        .container > div {
+            height: 200px;
+            width: 200px;
+            border: 4px solid black;
+            border-radius: 20px;
+            text-align: center;
+            color: aliceblue;
+        }
+        .card1{
+            background-color:brown;
+            position: absolute;
+            /* left: 50px; */
+        }
+         .card2{
+            background-color:blue;
+            position: absolute;
+            left: 100%;
+            transform: translate(-100%,0%);
+        }
+         .card3{
+            background-color:blueviolet;
+            position: absolute;
+            top: 100%;
+            transform: translate(0%,-100%);
+        }
+         .card4{
+            background-color:green;
+            position: absolute;
+            left: 100%;
+            top: 100%;
+            transform: translate(-100%,-100%);
+        }
+
+
+
+    </style>
+</head>
+<body>
+
+    <!-- <div class="container1">
+        <input type="text" placeholder="search...">
+    </div> -->
+
+    <!-- .card$*4>{card$} -->
+     <div class="container">
+    <div class="card1">card1</div>
+    <div class="card2">card2</div>
+    <div class="card3">card3</div>
+    <div class="card4">card4</div>
+    </div>
+</body>
+</html>

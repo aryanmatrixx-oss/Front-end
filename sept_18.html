@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+        margin: 0;
+    }
+    body{
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .box{
+        height: 200px;
+        width: 200px;
+        border-radius: 10%;
+        background-color: green;
+        transition-property: scale, transform , background-color;
+        transition-duration: 3s;
+        transition-timing-function: ease-out;
+        /* transition-delay: 1s; */
+
+    }
+    .box:hover{
+        /*  we are using hight and width together now use scale at that place */
+        scale: 2;
+        /* transform: rotate(120deg); */
+        /* transform: translateX(50px); */
+        transform: skew(360deg);
+        background-color: red;
+    }
+    p{
+        text-align: center;
+    }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p>hi everyone</p>
+    </div>
+</body>
+</html>

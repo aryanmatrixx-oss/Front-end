@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+        margin: 0;
+    }
+    body{
+        height: 100vh;
+        background-color:skyblue;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+    }
+    .road{
+        height: 30vh;
+        background-color: gray;
+        
+    }
+    .truck{
+        height: 60px;
+        width: 150px;
+        background-color: red;
+        border-radius: 10%;
+        position: absolute;
+        bottom: 100px;
+        left: -150px;
+        animation:move 4s infinite linear;
+    }
+    .wheel{
+        height: 40px;
+        width: 40px;
+        background-color: black;
+        border-radius: 100%;
+        position: absolute;
+        bottom: -15px;
+    }
+    .right{
+        right: 15px;
+
+    }
+    .left{
+        left: 15px;
+
+    }
+    @keyframes move{
+        from{
+            left: -150px;
+        }
+        to{
+            left: 100vw;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div class="road">
+        <div class="truck">
+          <div class="wheel left"></div>
+          <div class="wheel right"></div>
+        </div>
+    </div>
+</body>
+</html>

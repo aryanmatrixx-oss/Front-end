@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+        }
+       body{
+        height: 100vh;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        background-color: peru;
+       }
+       .box{
+        display: flex;
+        gap: 50px;
+       }
+       .box>img{
+        border-radius: 10%;
+        transition-property: transform;
+        transition-duration: 0.5s;
+        transition-timing-function: ease-out;
+       }
+       .box img:hover {
+         transform: rotate(-360deg);
+       } 
+
+       img{
+        height: 150px;
+        width: 150px;
+       }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="./images (1).jpeg" alt="photo" id="photo">
+        <img src="./download (1).jpeg" alt="photo1" id="photo1">
+        <img src="./download (2).jpeg" alt="photo2" id="photo2">
+        <img src="./download.jpeg" alt="photo3" id="photo3">
+    </div>
+</body>
+</html>

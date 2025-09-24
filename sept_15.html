@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: gray;
+        }
+        header{
+            display:flex;
+            color: aliceblue;
+            background-color: black;
+            height: 10vh;
+            align-items: center;
+        }
+        h1{
+            flex-grow: 3;
+        }
+        nav{
+            flex-grow: 2;
+            font-family: cursive;
+            font-size: larger;
+        }
+        a{
+            color: aliceblue;
+            text-decoration: none;
+        }
+        nav{
+            display: flex;
+            justify-content:space-evenly ;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr ;
+            grid-template-rows: 1fr 1fr;
+            gap: 15px;
+        }
+        img{
+            height: 100%;
+            width:100% ;
+        }
+        img:nth-child(2){
+            grid-column-start: 2;
+           grid-column-end: 4;
+        }
+         img:nth-child(4){
+            grid-column-start: 1;
+           grid-column-end: 3;
+        }
+         img:nth-child(5){
+           grid-column:3/5;
+        }
+        img:hover{
+            cursor: pointer;
+            transform: scale(1.02);
+           transition: transform 0.3s ease-in-out;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+    <h1>Art gallery</h1>
+    <!-- here # in hred mean deadlink not going any where -->
+    <nav>
+        <a href="#">home</a> 
+        <a href="#">about</a>
+        <a href="#">section</a>
+        <a href="#">login</a>
+    </nav>
+    </header>
+    <main>
+        <h2>Photos</h2>
+        <section class="grid">
+            <img src="./download (1).jpeg" alt="">
+            <img src="./download (2).jpeg" alt="">
+            <img src="./download.jpeg" alt="">
+            <img src="./images.jpeg" alt="">
+            <img src="./images (1).jpeg" alt="">
+        </section>
+    </main>
+</body>
+</html>

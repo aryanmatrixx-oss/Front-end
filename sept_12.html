@@ -1,0 +1,64 @@
+<!-- [ flex-shrink ] defines how much a flex item will shrink if there isn’t enough space in the flex container. -->
+
+<!-- Use Flexbox → for small, linear layouts (navbars, cards in a row, buttons)
+
+     Use Grid →    for bigger, complex layouts (web page structure, image galleries, multi-row + column designs)
+-->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sept_12</title>
+    <style>
+         .container{
+        display: grid;
+        grid-template-columns: 100px 100px;
+        grid-template-rows: 1fr 1fr 2fr;
+
+    }
+    .container > div {
+        height:200px ;
+        width: 200px;
+        color: white;
+    }
+    .box1{
+        background-color: blue;
+        order: 4;
+    }
+    .box2{
+        background-color: green;
+        order: 3;
+    }
+    .box3{
+        background-color: gray;
+    }
+    .box4{
+        background-color: purple;
+        order: -1;
+    }
+    
+    .box5{
+        background-color: palevioletred;
+    }
+    .box6{
+        background-color:yellow;
+        order: -1;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">box1</div>
+        <div class="box2">box2</div>
+        <div class="box3">box3</div>
+        <div class="box4">box4</div>
+        <div class="box5">box5</div>
+        <div class="box6">box6</div>
+    </div>
+</body>
+</html>

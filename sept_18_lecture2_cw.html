@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+        margin: 0;
+    }
+    body{
+        height: 100vh;
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: top;;
+    }
+    .box{
+        height: 150px;
+        width: 150px;
+        border-radius: 10%;
+        background-color: white;
+        border-radius: 100%;
+        animation-name: spin;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+       
+
+    }
+
+    @keyframes spin{
+       0%{
+            background-color: red;
+             transform: translatey(0);
+        }
+        50%{
+            transform: translatey(50vh)
+          
+        }
+        100%{
+           background-color: red;
+        }
+
+    }
+   
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

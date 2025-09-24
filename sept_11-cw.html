@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            height: 200vw;
+        }
+        .sticky_widget{
+            height: 120px;
+            width: 200px;
+            color:white;
+            background-color:black;
+            position: fixed;
+            left: 170px;
+            top: 100px;
+        }
+        aside{
+            height: 200vw;
+            width: 140px;
+            background-color:grey;
+            position: absolute;
+            left: 0
+        }
+        header{
+            height: 50px;
+            width: 100vw;
+            background-color:aqua;
+            text-align: center;
+            
+        }
+        section{
+            margin-top: 200px;
+            margin-left: 170px;
+        
+        }
+
+    </style>
+</head>
+<body>
+    <nav style="display: flex; justify-content: center; align-items: center;" >
+    <header style="padding-top: 20px;">fixed header</header>
+    </nav>
+    <aside>sidebar (absolute)</aside>
+    <main>
+        <aside class="sticky_widget">sticky widget (scroll to see effect)</aside>
+        <section>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis harum distinctio magnam obcaecati corrupti eligendi hic, soluta ad voluptatem fugit eius deleniti repudiandae doloribus blanditiis, magni atque, quod molestiae fuga neque nam quis quas porro nulla consectetur. Officiis ipsam, vel perferendis similique vitae adipisci recusandae error aliquid officia quaerat unde magni amet molestias voluptas voluptatem tempora fugiat aliquam, soluta rem eligendi. In totam consectetur molestiae animi quaerat beatae harum sapiente.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores, eveniet.</p>
+        </section>
+    </main>
+
+    <footer>static footer</footer>
+
+</body>
+</html>

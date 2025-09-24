@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+        margin: 0;
+    }
+    body{
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: black;
+    }
+    .box{
+        height: 200px;
+        width: 200px;
+        border-radius: 10%;
+        background-color: white;
+        animation-name: spin;
+        animation-duration: 1s;
+        animation-iteration-count: infinite;
+        /* transition-property: scale, transform , background-color;
+        transition-duration: 3s;
+        transition-timing-function: ease-out; */
+        /* transition-delay: 1s; */
+
+    }
+    /* .box:hover{
+        /*  we are using hight and width together now use scale at that place */
+        /* scale: 2; */
+        /* background-color: red; */
+        /* transform: skew(120deg); */
+        /* transform: translateX(50px); */
+        /* transform: rotate(360deg); }*/
+
+    @keyframes spin{
+        0%{
+            background-color: yellow;
+              transform: rotate(-180);
+        }
+        20%{
+            background-color: blue;
+            border-radius: 50%;
+        }
+        40%{
+            background-color: black;
+        }
+        60%{
+            background-color:purple
+        }
+        100%{
+            background-color: red;
+            transform: rotate(180deg);
+        }
+
+    }
+   
+    </style>
+</head>
+<body>
+    <div class="box">
+    </div>
+  
+    <audio src="./Juice_Wrld_-_Candles.mp3" controls></audio>
+   
+</body>
+</html>

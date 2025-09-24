@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            background-color: black;
+            color: white;
+            height: 100px;
+            width: 100vw;
+            align-items: center;
+            display: flex;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+            font-family: cursive;
+            font-size: 1.5rem;
+
+        }
+        h1{
+            flex-grow: 3;
+        }
+        nav{
+            flex-grow: 2;
+        }
+        nav{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        a:hover{
+            color: white;
+            cursor: pointer;
+        }
+        span{
+            height: 3px;
+            width: 20px;
+            background-color: white;
+            display: block;
+            margin: 3px;
+            
+        }
+        /* label{
+            display: none;
+        } */
+         @media screen and (max-width:600px){
+            nav{
+                position: absolute;
+                top: 10vh;
+                background-color: black;
+                display: flex;
+                color: white;
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+
+            }
+            label{
+                display: block;
+            }
+            nav{
+                display: none;
+            }
+         }
+         input:checked ~ nav{
+            display: flex;
+         }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>WEBSITE</h1>
+        <input type="checkbox" id="nav-btn">
+        <label for="nav-btn"><span></span><span></span><span></span></label>
+        <nav>
+            <a href="#">home</a>
+            <a href="#">print</a>
+            <a href="#">info</a>
+            <a href="#">about</a>
+        </nav>
+    </header>
+</body>
+</html>

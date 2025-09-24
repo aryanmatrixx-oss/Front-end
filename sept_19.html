@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>orbit</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            height: 100vh;
+            background-color: black;
+        }
+
+        .orbit {
+            z-index: -2;
+            height:50vmin;
+            width:50vmin ;
+            /* background-color: azure; */
+            border: 0.01px white solid;
+            border-radius: 100%;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            left: 30%;
+            top: 30%;
+            animation: spin 10s infinite linear;
+        }
+
+        .sun {
+            height: 150px;
+            width: 150px;
+            background-color: yellow;
+            border-radius: 50%;
+            position: absolute;
+            /* display: flex; */
+            transform: translate(250%, 220%);
+
+        }
+
+        .earth {
+            height: 70px;
+            width: 70px;
+            background-color: blue;
+            border-radius: 50%;
+            position: absolute;
+            bottom: -20px;
+            animation: spin 3s linear infinite;
+        }
+
+        .moon {
+            height: 30px;
+            width: 30px;
+            background-color: white;
+            border-radius: 50%;
+            position: absolute;
+            transform: translate(370%,220%)
+
+        }
+
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+
+        }
+
+        .ora {
+            height: 130px;
+            width: 130px;
+            border: 0.1px white solid;
+            border-radius: 100%;
+            position: absolute;
+            transform: translate(-30px, -30px)
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sun"></div>
+    <div class="orbit">
+        <div class="earth">
+            <div class="ora">
+                <div class="moon"></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
