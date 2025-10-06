@@ -1,0 +1,51 @@
+/* *{
+    margin: 0px;
+    padding: 0px;
+} */
+p{
+    color: red; text-align: center;
+}
+div{
+    height: 300px; ;
+    width: 250px;
+    color: wheat;
+    background-color: black;
+    margin: auto;
+    border: 20px solid purple;
+    border-radius: 15px;
+    box-shadow: 15px 15px 15px 15px red;
+    padding-left: 20px;
+
+}
+
+/* these 4 are pseudo class important */
+/* hover is for cursor when we go on button with cursor is change color or what ever */
+button:hover{
+    background-color: green;
+    color: white;
+}
+
+/* active is for highlight the button when we click */
+input:active{
+    color: blueviolet;
+    background-color: blue;
+}
+input:focus{
+    background-color: aquamarine;
+}
+li:nth-child(1){
+color: purple;
+}
+
+li:nth-last-child(2){
+    color: blue;
+}
+.div{
+    background-color:purple;
+}
+.div1{
+    color: yellow;
+}
+.div2{
+    color: turquoise;
+}

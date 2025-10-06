@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form tag html</title>
+    <style>
+        form {
+             border:1px solid=red;
+             width: 500px;
+             background-color:palegoldenrod ;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h1>form tag</h1>
+      <div>
+        <label> enter your mail</label>
+        <input type="email" placeholder="example@.com" name="email"/>
+        <input type="text" placeholder="enter name" value="aarynnn"/>
+        <button type="submit">click me or submit what ever you like </button>
+      </div>
+      <div>
+        <label>enter your password</label>
+        <input type="password"/>
+        <input type="submit"/>
+      </div>
+      <div>
+        <input type="submit" value="xyz"/> 
+      </div>
+      <div>
+        <fieldset>
+        <legend>select subjects</legend>
+        <input type="checkbox" id="physics" name="subject" value="physics">
+        <label for="physics">physics</label>
+        </fieldset>
+      </div>
+      <div>
+        <fieldset>
+        <legend>select subjects</legend>
+        <input type="checkbox" id="maths" name="subject" value="maths" checked>
+        <label for="maths">maths</label>
+        </fieldset>
+      </div>
+      <div>
+        <input type="radio" id="levis"  name="brand" value="levis"/>
+        <label for="levis">levis</label>
+        <input type="radio" id="us_polo" name="brand" value="us polo">
+        <label for="us polo">us polo</label>
+      </div>
+      <!-- now there is no use of for and id if we  wrap input with label tab-->
+      <label>
+      <input type="radio" name="brand" value="levis"> Levis
+      </label>
+
+      <label>
+      <input type="radio" name="brand" value="us_polo"> US Polo
+      </label>
+      <select>
+        <option>sdsd</option>
+        <option>sdsd</option>
+        <option>sdsd</option>
+        <option>sdsd</option>
+        <option>sdsd</option>
+      </select>
+      <input type="date" />
+      <input type="datetime-local" />
+      <input type="tel"  />
+      <button type="reset">reset</button>
+    </form>
+    
+</body>
+</html>

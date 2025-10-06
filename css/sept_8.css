@@ -1,0 +1,35 @@
+
+:root{
+    --text-color: blue
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* div >p {
+    color: blue;
+} 
+ section >p{
+    color: blue;
+ }
+  section >h1{
+    color: aquamarine;
+  } */
+
+  p ~ h1{
+    color: blueviolet;
+  }
+  dob:hover{
+    color: blue;
+    background-color:red;
+  }
+  
